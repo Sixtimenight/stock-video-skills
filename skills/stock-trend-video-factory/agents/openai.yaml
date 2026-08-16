@@ -1,0 +1,4 @@
+interface:
+  display_name: "股票走势量产视频工厂"
+  short_description: "批量生成带来源研究、平滑曲线和质检的标的走势短视频"
+  default_prompt: "Use $stock-trend-video-factory to turn one or more targets into source-aware stock-style timeline videos."

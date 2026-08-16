@@ -1,0 +1,22 @@
+{
+  "targets": [
+    {
+      "slug": "tulip",
+      "name": "郁金香",
+      "kind": "year",
+      "start_title": "1634年",
+      "header": "1634—1637 · 郁金香狂热",
+      "mode": "历史泡沫代理",
+      "bankrupt": true,
+      "final_note": "1637年泡沫破裂 · 合约价值近乎归零",
+      "sources": [
+        "https://www.aeaweb.org/articles?id=10.1257/jep.4.2.35"
+      ],
+      "anchors": [
+        {"time": 1634, "value": 1.0, "phase": "普通花卉 · 市场尚未发热"},
+        {"time": 1636.8, "value": 25.0, "phase": "郁金香狂热 · 泡沫膨胀"},
+        {"time": 1637, "value": 0.0, "phase": "泡沫破裂 · 价值断崖归零"}
+      ]
+    }
+  ]
+}

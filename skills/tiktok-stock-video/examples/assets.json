@@ -1,0 +1,8 @@
+{
+  "assets": [
+    {"symbol": "BTC-USD", "name": "BITCOIN", "slug": "bitcoin", "start": "2014-09-17"},
+    {"symbol": "ETH-USD", "name": "ETHEREUM", "slug": "ethereum", "start": "2017-11-09"},
+    {"symbol": "NVDA", "name": "NVIDIA", "slug": "nvidia", "start": "2014-01-02"},
+    {"symbol": "TSLA", "name": "TESLA", "slug": "tesla", "start": "2014-01-02"}
+  ]
+}

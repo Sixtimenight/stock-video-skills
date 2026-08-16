@@ -1,0 +1,6 @@
+Included binary assets are supplied by the project owner for this Skill package:
+
+- tiktok-bgm-36s.m4a: the project's 36-second reference BGM.
+- AlibabaPuHuiTi-3-105-Heavy.ttf and AlibabaPuHuiTi-3-55-Regular.ttf: Alibaba PuHuiTi 3.0 font files.
+
+The package owner represents that these files may be redistributed with this repository. This notice is not a separate license grant. Do not reuse the BGM or font files outside the permitted scope, and replace them with assets you are licensed to distribute if that representation does not apply to your copy.

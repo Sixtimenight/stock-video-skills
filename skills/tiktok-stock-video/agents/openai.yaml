@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok Stock Video Factory"
+  short_description: "Generate reusable TikTok stock-history videos"
+  default_prompt: "Use $tiktok-stock-video to render a 36-second TikTok stock video for a specified ticker, start date, investment amount, and BGM."
